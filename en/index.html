@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GNSS and surveying apps | Nanich87</title>
+    <meta name="description" content="Free Android apps for RTK GNSS positioning, land surveying, car costs and household bills. Downloads and source code on GitHub.">
+    <link rel="canonical" href="https://nanich87.github.io/en/">
+    <link rel="alternate" hreflang="bg" href="https://nanich87.github.io/">
+    <link rel="alternate" hreflang="en" href="https://nanich87.github.io/en/">
+    <link rel="alternate" hreflang="x-default" href="https://nanich87.github.io/en/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GNSS and surveying apps | Nanich87">
+    <meta property="og:description" content="Free Android apps for RTK GNSS positioning, land surveying, car costs and household bills. Downloads and source code on GitHub.">
+    <meta property="og:url" content="https://nanich87.github.io/en/">
+    <meta property="og:image" content="https://nanich87.github.io/images/share-en.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="../images/geomap-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <header class="band board">
+      <div class="wrap">
+        <nav>
+          <a class="name" href="https://github.com/Nanich87">Nanich87</a>
+          <a href="#survey">Surveying</a>
+          <a href="#home">Everyday</a>
+          <a href="#raspberry">Raspberry Pi</a>
+          <a href="#hardware">Hardware</a>
+          <a href="#tools">Tools</a>
+          <a href="../" hreflang="bg" lang="bg">Български</a>
+        </nav>
+        <div class="hero">
+          <div>
+            <h1>Android apps for precise positioning and everyday life</h1>
+            <p>RTK GNSS on your phone, field surveying, car costs and household bills. They are free, and the code is on GitHub.</p>
+            <div class="buttons">
+              <a class="button" href="#survey">See the apps</a>
+              <a class="source" href="https://github.com/Nanich87">GitHub profile</a>
+            </div>
+          </div>
+          <div class="stage">
+          <svg viewBox="0 0 860 860" aria-hidden="true" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="2">
+            <circle cx="430" cy="430" r="420"/>
+            <circle cx="430" cy="430" r="290"/>
+            <circle cx="430" cy="430" r="160"/>
+            <path d="M430 10v840M10 430h840"/>
+            <g stroke="none" fill="#ffc933">
+              <circle cx="690" cy="300" r="11"/>
+              <circle cx="180" cy="280" r="11"/>
+              <circle cx="640" cy="690" r="11"/>
+              <circle cx="400" cy="90" r="11"/>
+              <circle cx="250" cy="720" r="11"/>
+            </g>
+          </svg>
+            <img src="../images/rtklora-en-base.webp" alt="RTK LoRa: base screen" width="540" height="1170" class="back">
+            <img src="../images/rtkgps-skyplot.webp" alt="RTKGPS+ with a fixed solution and a sky plot" width="540" height="1066" class="front">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="band" id="survey">
+        <div class="wrap">
+          <h2>Surveying and GNSS</h2>
+
+          <article class="app">
+            <div>
+            <div class="title">
+              <img src="../images/geomap-icon.svg" alt="" width="60" height="60">
+              <h3>GeoMap</h3>
+            </div>
+            <p>Field surveying with an external GNSS receiver (u-blox, Unicore) over Bluetooth or Wi-Fi.</p>
+            <p class="needs">Android 8.0 or newer. In English and Bulgarian.</p>
+            <div class="buttons">
+              <a class="button" href="https://github.com/Nanich87/geomap-android/releases/latest" aria-label="Download APK: GeoMap">Download APK</a>
+              <a class="source" href="https://github.com/Nanich87/geomap-android" aria-label="Source code: GeoMap">Source code</a>
+            </div>
+            </div>
+            <div class="plain">
+              <ul>
+                <li>RTK corrections over NTRIP</li>
+                <li>Bulgarian CCS2005 coordinates (EPSG:7801) and site calibration</li>
+                <li>Points, lines and polygons in a GeoPackage that QGIS opens directly</li>
+                <li>Stakeout, plus length, area and angle measurement</li>
+                <li>WMS and WFS services, orthophoto and offline maps</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="app">
+            <div>
+            <div class="title">
+              <img src="../images/rtkgps-icon.webp" alt="" width="60" height="60">
+              <h3>RTKGPS+</h3>
+            </div>
+            <p>Positioning with centimetre accuracy, computed on the phone itself with RTKLIB-EX 2.5.1.</p>
+            <ul>
+              <li>Receivers over Bluetooth and USB, base station over NTRIP</li>
+              <li>GPS, GLONASS, Galileo, BeiDou, QZSS and SBAS</li>
+              <li>Raw data logging for post-processing</li>
+            </ul>
+            <p class="needs">Android 6.0 or newer, 64-bit ARM. Needs a receiver that outputs raw measurements. Builds on <a href="https://github.com/illarionov/RtkGps">RtkGps</a> by Alexey Illarionov and <a href="https://github.com/eltorio/RtkGps">RtkGps+</a> by Ronan Le Meillat.</p>
+            <div class="buttons">
+              <a class="button" href="https://github.com/Nanich87/RtkGpsAndroid/releases/latest" aria-label="Download APK: RTKGPS+">Download APK</a>
+              <a class="source" href="https://github.com/Nanich87/RtkGpsAndroid" aria-label="Source code: RTKGPS+">Source code</a>
+            </div>
+            </div>
+            <div class="shots">
+              <img src="../images/rtkgps-status.webp" alt="RTKGPS+: status and signal strength" width="540" height="1066" loading="lazy">
+              <img src="../images/rtkgps-map.webp" alt="RTKGPS+: map" width="540" height="1066" loading="lazy">
+            </div>
+          </article>
+
+          <article class="app">
+            <div>
+            <div class="title">
+              <img src="../images/rtklora-icon.webp" alt="" width="60" height="60">
+              <h3>RTK LoRa</h3>
+            </div>
+            <p>An RTK base and rover from two cheap LilyGO T-Beam v1.1 boards. Corrections travel over LoRa, with no internet.</p>
+            <ul>
+              <li>ESP32 firmware and an app that controls the boards over Bluetooth</li>
+              <li>The base sends RTCM3, and a rover accepts only its own base</li>
+              <li>Feeds RTKLIB on a computer or phone</li>
+            </ul>
+            <p class="needs">Android 8.0 or newer and two boards. GPS L1 only: open sky and short baselines, up to a few kilometres.</p>
+            <div class="buttons">
+              <a class="button" href="https://github.com/Nanich87/rtk-lora/releases/latest" aria-label="Download APK: RTK LoRa">Download APK</a>
+              <a class="source" href="https://github.com/Nanich87/rtk-lora" aria-label="Source code: RTK LoRa">Source code</a>
+            </div>
+            </div>
+            <div class="shots">
+              <img src="../images/rtklora-en-base.webp" alt="RTK LoRa: base screen" width="540" height="1170" loading="lazy">
+              <img src="../images/rtklora-en-scan.webp" alt="RTK LoRa: connecting to a board" width="540" height="1170" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="band" id="home">
+        <div class="wrap">
+          <h2>Everyday</h2>
+          <div class="home">
+          <article>
+            <div class="title">
+              <img src="../images/mycar-icon.webp" alt="" width="60" height="60">
+              <h3>My Car</h3>
+            </div>
+            <p>Costs, servicing and expiry dates for each of your cars.</p>
+            <ul>
+              <li>Average fuel consumption and costs by category</li>
+              <li>When each part was replaced and when it is next due</li>
+              <li>Reminders for vignette, insurance and inspection</li>
+            </ul>
+            <p class="needs">Android 7.0 or newer. Interface in Bulgarian only. Data stays on the phone.</p>
+            <div class="buttons">
+              <a class="button" href="https://github.com/Nanich87/my-car/releases/latest" aria-label="Download APK: My Car">Download APK</a>
+              <a class="source" href="https://github.com/Nanich87/my-car" aria-label="Source code: My Car">Source code</a>
+            </div>
+            <div class="shots">
+              <img src="../images/mycar-car.webp" alt="My Car: documents and costs" width="360" height="780" loading="lazy">
+            </div>
+          </article>
+          <article>
+            <div class="title">
+              <img src="../images/expenses-icon.webp" alt="" width="60" height="60">
+              <h3>Bills</h3>
+            </div>
+            <p>Water, electricity, heating and mobile services in one place.</p>
+            <ul>
+              <li>Comparison with the same period last year</li>
+              <li>Chart of the last 12 months</li>
+              <li>Backup to a file and restore</li>
+            </ul>
+            <p class="needs">Android 7.0 or newer. In English and Bulgarian. Data stays on the phone.</p>
+            <div class="buttons">
+              <a class="button" href="https://github.com/Nanich87/my-expenses/releases/latest" aria-label="Download APK: Bills">Download APK</a>
+              <a class="source" href="https://github.com/Nanich87/my-expenses" aria-label="Source code: Bills">Source code</a>
+            </div>
+            <div class="shots">
+              <img src="../images/expenses-en-home.webp" alt="Bills: home screen" width="540" height="1068" loading="lazy">
+            </div>
+          </article>
+          <article>
+            <div class="title">
+              <img src="../images/calorie-icon.webp" alt="" width="60" height="60">
+              <h3>Calorie Burn Calculator</h3>
+            </div>
+            <ul>
+              <li>Body weight, GPS walks and estimated calories burned</li>
+              <li>BMI, BMR, RMR and body fat percentage</li>
+              <li>GPX export of your walks</li>
+            </ul>
+            <p class="needs">Android 7.0 or newer. In English and Bulgarian.</p>
+            <div class="buttons">
+              <a class="button" href="https://github.com/Nanich87/calorie-burn-calculator-new/releases/latest" aria-label="Download APK: Calorie Burn Calculator">Download APK</a>
+              <a class="source" href="https://github.com/Nanich87/calorie-burn-calculator-new" aria-label="Source code: Calorie Burn Calculator">Source code</a>
+            </div>
+          </article>
+          <article>
+            <div class="title">
+              <img src="../images/dashcam-icon.svg" alt="" width="60" height="60">
+              <h3>Dashcam Live</h3>
+            </div>
+            <p>Live view and recording for “UCarDVR” USB dashcams, without the vendor app.</p>
+            <ul>
+              <li>Keeps recording with the screen off</li>
+              <li>Only reads from the camera and has no internet access</li>
+              <li>A Linux program is included</li>
+            </ul>
+            <p class="needs">Android 6.0 or newer for recording. Needs USB OTG.</p>
+            <div class="buttons">
+              <a class="button" href="https://github.com/Nanich87/dashcam-live/releases/latest" aria-label="Download APK: Dashcam Live">Download APK</a>
+              <a class="source" href="https://github.com/Nanich87/dashcam-live" aria-label="Source code: Dashcam Live">Source code</a>
+            </div>
+          </article>
+          </div>
+          <div class="install">
+            <h3>Installing</h3>
+            <p>The apps are APK files downloaded from GitHub, not from Google Play. The first time, Android will ask you to allow installs from your browser.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="band tools" id="raspberry">
+        <div class="wrap">
+          <h2>Raspberry Pi projects</h2>
+
+          <article class="app">
+            <div>
+              <h3>Raspberry Zero GNSS Logger</h3>
+              <p>A GNSS logger and RTK rover built on a Raspberry Pi Zero and a u-blox receiver. You control it from your phone through a web panel, with no screen, keyboard or internet.</p>
+              <ul>
+                <li>Raw UBX logging for PPK, even while the rover runs</li>
+                <li>RTK rover with RTKLIB and NTRIP corrections, serving NMEA over TCP</li>
+                <li>Position and track on a map, satellites and accuracy</li>
+                <li>Log downloads straight from the panel</li>
+              </ul>
+              <p class="needs">NEO-6M, NEO-M8T or ZED-F9P. NTRIP and map tiles need internet. The panel has no password, so use it only on a network you trust. Some of the code is based on ReachView by Emlid.</p>
+              <div class="buttons">
+                <a class="button" href="https://github.com/Nanich87/raspberry-zero-gnss-logger">Source code</a>
+              </div>
+            </div>
+            <img src="../images/raspberry-logger.webp" alt="Web panel of the GNSS logger with a fixed solution" width="1100" height="1109" class="panel" loading="lazy">
+          </article>
+
+          <dl>
+            <div>
+              <dt><a href="https://github.com/Nanich87/raspberry-pi-zero-base-station">Pi Zero base station</a></dt>
+              <dd>Logs raw ZED-F9P data to a MicroSD card for PPK or RTK. One button and one LED, no network.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/raspberry-pico-gnss-logger">Pi Pico GNSS logger</a></dt>
+              <dd>Records ZED-F9P data to a microSD card, for example for PPK of drone photos. In MicroPython, with Gerber files.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/raspberry-gnss-tablet">GNSS tablet</a></dt>
+              <dd>A 3D-printable enclosure for a Raspberry Pi with the official touchscreen.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/gnss-app">GNSS App</a></dt>
+              <dd>A Python program for collecting points from an NMEA receiver. For Raspberry Pi and Linux.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/pi-omx-player">Raspberry Pi OMXPlayer</a></dt>
+              <dd>A browser remote for videos on your TV. Needs Raspberry Pi OS with a working omxplayer.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/raspberry-pi-zero-w-base-rover-u-blox-neo-6m">Pi Zero W logger enclosure</a></dt>
+              <dd>Wiring, a 3D-printable enclosure and an LED board for the GNSS logger with a NEO-6M.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="band board" id="hardware">
+        <div class="wrap hardware">
+          <img src="../images/pcb-top.webp" alt="Round printed circuit board for a GNSS antenna" width="540" height="540" class="pcb" loading="lazy">
+          <div>
+            <h2>Build your own GNSS receiver</h2>
+            <p>Schematics, code and instructions for your own equipment with u-blox modules.</p>
+            <dl>
+            <div>
+              <dt><a href="https://github.com/Nanich87/gnss-antenna-pcb">PCB inside an antenna enclosure</a></dt>
+              <dd>A round 120 mm board for a ZED-F9P, Raspberry Pi Pico, Bluetooth and battery. Gerber files are ready to order.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/u-blox-neo-m8n">Raw data from a NEO-M8N</a></dt>
+              <dd>RTKLIB commands that enable raw measurements on firmware 2.01.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/esp32-cam-gnss-logger">ESP32-CAM logger</a></dt>
+              <dd>A tiny logger that records ZED-F9P data to a MicroSD card.</dd>
+            </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="band tools" id="tools">
+        <div class="wrap">
+          <h2>Desktop and web tools</h2>
+          <dl>
+            <div>
+              <dt><a href="https://github.com/Nanich87/SurfaceDesigner">Surface Designer</a></dt>
+              <dd>TIN surfaces, grading, contours, volumes, LandXML and DXF. For Windows.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/ngis">NGIS</a></dt>
+              <dd>A small web GIS for survey and design data, organised by project.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/BGS-2005-Map-Sheets-Generator">BGS 2005 map sheets</a></dt>
+              <dd>Generates map sheets in the Bulgarian coordinate system.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/Map-Grid-Crosses-Generator">Map Grid Crosses Generator</a></dt>
+              <dd>An AutoCAD add-in that draws grid crosses.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/csv-to-gpx-converter">CSV to GPX</a></dt>
+              <dd>A converter in plain JavaScript.</dd>
+            </div>
+            <div>
+              <dt><a href="https://github.com/Nanich87/DOS-To-Cyrillic-Text-Converter">DOS to Windows Cyrillic</a></dt>
+              <dd>Converts old texts in MIK, MSX and KOI8.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="band board">
+      <div class="wrap">
+        <p>More projects are on <a href="https://github.com/Nanich87?tab=repositories">GitHub</a>, with articles (in Bulgarian) on <a href="https://gnnmobile.eu">gnnmobile.eu</a>. Found a bug or have an idea? Open an issue in the app’s repository.</p>
+      </div>
+    </footer>
+  </body>
+</html>
