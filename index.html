@@ -53,7 +53,7 @@
               <circle cx="250" cy="720" r="11"/>
             </g>
           </svg>
-            <img src="images/rtklora-bg-base.webp" alt="RTK LoRa: екран на базата" width="540" height="1170" class="back">
+            <img src="images/geomap-bg-map.webp" alt="GeoMap: измерен полигон на картата с RTK Fixed" width="540" height="1170" class="back">
             <img src="images/rtkgps-skyplot.webp" alt="RTKGPS+ с фиксирано решение и карта на сателитите" width="540" height="1066" class="front">
           </div>
         </div>
@@ -72,20 +72,22 @@
               <h3>GeoMap</h3>
             </div>
             <p>Полеви измервания с външен GNSS приемник (u-blox, Unicore) през Bluetooth или Wi-Fi.</p>
-            <p class="needs">Android 8.0 или по-нов. На български и английски.</p>
+            <ul>
+              <li>RTK корекции през NTRIP</li>
+              <li>Координати в КС 2005 (EPSG:7801) и калибрация на обекта</li>
+              <li>Точки, линии и полигони в GeoPackage, който QGIS отваря директно</li>
+              <li>Трасиране и измерване на дължини, площи и ъгли</li>
+              <li>WMS и WFS услуги, ортофото и офлайн карти</li>
+            </ul>
+            <p class="needs">Android 8.0 или по-нов. На български и английски. Снимките са със симулирани данни.</p>
             <div class="buttons">
               <a class="button" href="https://github.com/Nanich87/geomap-android/releases/latest" aria-label="Изтегли APK: GeoMap">Изтегли APK</a>
               <a class="source" href="https://github.com/Nanich87/geomap-android" aria-label="Изходен код: GeoMap">Изходен код</a>
             </div>
             </div>
-            <div class="plain">
-              <ul>
-                <li>RTK корекции през NTRIP</li>
-                <li>Координати в КС 2005 (EPSG:7801) и калибрация на обекта</li>
-                <li>Точки, линии и полигони в GeoPackage, който QGIS отваря директно</li>
-                <li>Трасиране и измерване на дължини, площи и ъгли</li>
-                <li>WMS и WFS услуги, ортофото и офлайн карти</li>
-              </ul>
+            <div class="shots">
+              <img src="images/geomap-bg-map.webp" alt="GeoMap: измерен полигон на картата с RTK Fixed" width="540" height="1170" loading="lazy">
+              <img src="images/geomap-bg-stake.webp" alt="GeoMap: трасиране до точка" width="540" height="1170" loading="lazy">
             </div>
           </article>
 

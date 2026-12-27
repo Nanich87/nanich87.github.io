@@ -53,7 +53,7 @@
               <circle cx="250" cy="720" r="11"/>
             </g>
           </svg>
-            <img src="../images/rtklora-en-base.webp" alt="RTK LoRa: base screen" width="540" height="1170" class="back">
+            <img src="../images/geomap-en-map.webp" alt="GeoMap: a measured polygon on the map with RTK Fixed" width="540" height="1170" class="back">
             <img src="../images/rtkgps-skyplot.webp" alt="RTKGPS+ with a fixed solution and a sky plot" width="540" height="1066" class="front">
           </div>
         </div>
@@ -72,20 +72,22 @@
               <h3>GeoMap</h3>
             </div>
             <p>Field surveying with an external GNSS receiver (u-blox, Unicore) over Bluetooth or Wi-Fi.</p>
-            <p class="needs">Android 8.0 or newer. In English and Bulgarian.</p>
+            <ul>
+              <li>RTK corrections over NTRIP</li>
+              <li>Bulgarian CCS2005 coordinates (EPSG:7801) and site calibration</li>
+              <li>Points, lines and polygons in a GeoPackage that QGIS opens directly</li>
+              <li>Stakeout, plus length, area and angle measurement</li>
+              <li>WMS and WFS services, orthophoto and offline maps</li>
+            </ul>
+            <p class="needs">Android 8.0 or newer. In English and Bulgarian. Screenshots use simulated data.</p>
             <div class="buttons">
               <a class="button" href="https://github.com/Nanich87/geomap-android/releases/latest" aria-label="Download APK: GeoMap">Download APK</a>
               <a class="source" href="https://github.com/Nanich87/geomap-android" aria-label="Source code: GeoMap">Source code</a>
             </div>
             </div>
-            <div class="plain">
-              <ul>
-                <li>RTK corrections over NTRIP</li>
-                <li>Bulgarian CCS2005 coordinates (EPSG:7801) and site calibration</li>
-                <li>Points, lines and polygons in a GeoPackage that QGIS opens directly</li>
-                <li>Stakeout, plus length, area and angle measurement</li>
-                <li>WMS and WFS services, orthophoto and offline maps</li>
-              </ul>
+            <div class="shots">
+              <img src="../images/geomap-en-map.webp" alt="GeoMap: a measured polygon on the map with RTK Fixed" width="540" height="1170" loading="lazy">
+              <img src="../images/geomap-en-stake.webp" alt="GeoMap: staking out a point" width="540" height="1170" loading="lazy">
             </div>
           </article>
 
